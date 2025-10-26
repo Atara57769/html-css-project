@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.all{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    overflow: hidden;
+}
+.left{
+    background-color: black;
+    height: 100vh;
+    display: felx;
+    flex-direction: column;
+}
+.middle{
+    background-color: black;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.right{
+    background-color: black;
+    height: 100vh;
+}
+
+
+
+
+
+
+.threeleft{
+    width: 100%;
+    height: 60%;
+}
+.twoleft{
+    width: 100%;
+    height: 40%;
+}
+.score{
+    width: 80%;
+    height: 20%;
+    background-image: linear-gradient(to right,lightblue,#ffeb3b,pink,#ff4081);
+    margin: 35px;
+    font-size: larger;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+}
+.highscore{
+    width: 80%;
+    height: 20%;
+    background-image: linear-gradient(to right, lightblue,#ffeb3b,pink,#ff4081);
+    margin: 35px;
+    font-size: larger;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+}
+.time{
+    width: 80%;
+    height: 20%;
+    background-image: linear-gradient(to right,lightblue,#ffeb3b,pink,#ff4081);
+    margin: 35px;
+    font-size: larger;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+}
+.restart{
+    width: 30%;
+    height: 30%;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    background-size: cover;
+    background-image: url("../pic/restart.jpg");
+}
+.menu{
+    width: 30%;
+    height: 30%;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    background-size: cover;
+    background-image: url("../pic/exit.jpg");
+}
+
+
+
+.line{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 25%;
+    margin: 10px;
+}
+.row{
+    /*background-image: url("../pic/card.png");
+    background-size: cover;*/
+    width: 15%;
+    height: 80%;
+    margin: 5px;
+}

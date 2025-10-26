@@ -1,0 +1,77 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #8d3fb7;
+    font-size: 2.5rem;
+    margin-top: 30px;
+
+}
+.bigpic{
+    background-image: url("../pic/backgroung.webp");
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.links{
+  margin-top: 70px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+.one{
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+}
+.two{
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+}
+.none{
+    width: 180px;
+    height: 180px;
+    background-size: contain;
+    border-radius: 10px;
+    border: solid 3px #c559ff;
+    transition: all 0.8s ease-in-out;
+
+}
+.none:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #ff4081;
+}
+.a1{
+    background-image: url("../pic/f.jpg");
+}
+.a2{
+    background-image: url("../pic/b.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.a3{
+    background-image: url("../pic/d.jpg");
+}
+.a4{
+    background-image: url("../pic/c.jpg");
+}
+.a5{
+    background-image: url("../pic/e.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.a6{
+    background-image: url("../pic/a.jpg");
+}

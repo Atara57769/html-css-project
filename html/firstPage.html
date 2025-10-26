@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Games</title>
+    <link rel="stylesheet" href="..\css\firstPage.css" />
+    <script src="..\js\firstPage.js" defer> </script>
+  </head>
+  <body>
+    <div class="main">
+        <div class="butt">
+          <button class="logIn in">Log in</button>
+          <button class="signUp in">Sign up</button>
+        </div>
+        <div class="block">
+          <div class="none n1">
+            <form>
+              <label for="firstname1"> שם פרטי * </label>
+              <br />
+              <input
+                type="text"
+                required
+                id="firstname1"
+                name="f_name"
+                namespace="f_name"
+                class="name1 inputname"
+              />
+              <br />
+              <label for="lastname"> שם משפחה * </label>
+              <br />
+              <input
+                type="text"
+                required
+                id="lastname"
+                name="l_name"
+                class=" inputname"
+              />
+              <br />
+              <label for="phone"> טלפון * </label>
+              <br />
+              <input
+                type="text"
+                required
+                id="phone"
+                name="phone"
+                class=" inputname"
+              />
+              <br />
+              <label for="pass1"> סיסמה * </label>
+              <br />
+              <input
+                type="password"
+                required
+                id="pass1"
+                name="pass"
+                class="pass1 inputname"
+              />
+              <br />
+              <input type="submit" name="sub" value="שלח" class="sub sub1" />
+            </form>
+          </div>
+          <div class="blockIn n2">
+            <form>
+              <label for="firstname"> שם פרטי * </label>
+              <br />
+              <input
+                type="text"
+                required
+                id="firstname"
+                name="f_name"
+                namespace="f_name"
+                class="name2 inputname"
+              />
+              <br />
+              <label for="password"> סיסמה * </label>
+              <br />
+              <input
+                type="password"
+                required
+                id="pass"
+                name="pass"
+                class="pass2 inputname"
+              />
+              <br />
+              <input type="submit" name="sub" value="שלח" class="sub sub2" />
+            </form>
+          </div>
+        </div>
+    </div>
+  </body>
+</html>
